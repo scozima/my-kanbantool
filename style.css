@@ -1,35 +1,80 @@
-body.kt-extensions-custom_theme--dark div.kt-side-panel-slide kt-board>thead>tr>th {
-    padding: 10px;
+/* ==========================================================================
+   ボード全体：行・タスクリストの高さ調整
+   ========================================================================== */
+
+/* ボディ行の固定高さを解除して内容に合わせる */
+kt-board > tbody > tr {
+  height: unset;
 }
 
-kt-board>tbody>tr {
-    height: unset;
-}
+/* タスクリストの最小高さを解除して不要な余白をなくす */
 kt-board > tbody > tr > td kt-tasklist,
 kt-board > thead > tr > td kt-tasklist {
   min-height: unset;
 }
 
-kt-board>thead>tr>th, kt-board>tbody>tr>th {
-    padding: 10px;
+/* ==========================================================================
+   ボード全体：見出しセルの余白調整
+   ========================================================================== */
+
+/* ヘッダー・スイムレーン見出しの余白を統一（ダークテーマ時の詳細度高い指定も上書き） */
+body.kt-extensions-custom_theme--dark div.kt-side-panel-slide kt-board > thead > tr > th,
+kt-board > thead > tr > th,
+kt-board > tbody > tr > th {
+  padding: 10px;
 }
 
+/* ==========================================================================
+   ボードの四隅：角丸
+   ========================================================================== */
+
+/* 左上 */
+kt-board > thead > tr:first-of-type > :first-child {
+  border-top-left-radius: 30px;
+}
+
+/* 右上 */
+kt-board > thead > tr:first-of-type > :last-child {
+  border-top-right-radius: 30px;
+}
+
+/* 左下 */
+kt-board > tbody > tr:last-of-type > :first-child {
+  border-bottom-left-radius: 30px;
+}
+
+/* 右下 */
+kt-board > tbody > tr:last-of-type > :last-child {
+  border-bottom-right-radius: 30px;
+}
+
+/* ==========================================================================
+   レーン見出し・説明のレイアウト調整
+   ========================================================================== */
+
+/* 追従する見出し要素のマージンをリセットし、要素を逆順の縦並びにする */
 .kt-js-affix-v {
-    margin-top: unset!important;
-    margin: unset;
-    display: flex;
-    flex-direction: column-reverse;
-    row-gap: 5px;
-    align-items: center;
-    text-align: left;
+  margin: unset;
+  margin-top: unset !important; /* JS 等で付与される上マージンを打ち消す */
+  display: flex;
+  flex-direction: column-reverse;
+  row-gap: 5px;
+  align-items: center;
+  text-align: left;
 }
 
+/* レーン説明を内容幅にして右寄せ配置にする */
 .kt-lane-description {
-    width: fit-content;
-    height: 100%;
-    margin: 0 0 0 auto!important;
+  width: fit-content;
+  height: 100%;
+  margin: 0 0 0 auto !important;
 }
 
+/* ==========================================================================
+   ポップオーバー
+   ========================================================================== */
+
+/* ポップオーバーの幅を親要素いっぱいに広げる */
 .popover {
-    width: 100%;
+  width: 100%;
 }
