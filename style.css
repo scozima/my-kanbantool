@@ -10,6 +10,27 @@ kt-board > thead > tr > td kt-tasklist {
   min-height: unset;
 }
 
+kt-board>thead>tr>th, kt-board>tbody>tr>th {
+    padding: 10px;
+}
+
 .kt-js-affix-v {
     margin-top: unset;
+}
+
+.kt-js-affix-v {
+    margin: unset;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+}
+
+.kt-lane-description {
+    width: 100%;
+    height: 100%;
+    text-align: right;
+}
+
+.popover {
+    width: 100%;
 }
