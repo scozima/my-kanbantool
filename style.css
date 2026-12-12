@@ -43,8 +43,8 @@ kt-board > tbody > tr:last-of-type > :first-child {
   border-bottom-left-radius: 30px;
 }
 
-/* 右下 */
-kt-board > tbody > tr:last-of-type > :last-child {
+/* 右下（末尾に非表示の .kt-stage-hidden があるため .kt-hlast を指定） */
+kt-board > tbody > tr:last-of-type > td.kt-hlast {
   border-bottom-right-radius: 30px;
 }
 
