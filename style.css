@@ -19,13 +19,15 @@ kt-board>thead>tr>th, kt-board>tbody>tr>th {
     margin: unset;
     display: flex;
     flex-direction: column-reverse;
+    row-gap: 5px;
     align-items: center;
+    text-align: left;
 }
 
 .kt-lane-description {
-    width: 100%;
+    width: fit-content;
     height: 100%;
-    text-align: right;
+    margin: 0 0 0 auto;
 }
 
 .popover {

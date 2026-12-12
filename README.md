@@ -13,5 +13,5 @@
 ![Developer Tools](./img/img01.png)
 
 ```text
-https://cdn.jsdelivr.net/gh/scozima/my-kanbantool@main/style.css
+https://scozima.github.io/my-kanbantool/style.css
 ```
