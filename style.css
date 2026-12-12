@@ -27,7 +27,7 @@ kt-board>thead>tr>th, kt-board>tbody>tr>th {
 .kt-lane-description {
     width: fit-content;
     height: 100%;
-    margin: 0 0 0 auto;
+    margin: 0 0 0 auto!important;
 }
 
 .popover {
