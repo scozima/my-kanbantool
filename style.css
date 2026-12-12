@@ -15,10 +15,7 @@ kt-board>thead>tr>th, kt-board>tbody>tr>th {
 }
 
 .kt-js-affix-v {
-    margin-top: unset;
-}
-
-.kt-js-affix-v {
+    margin-top: unset!important;
     margin: unset;
     display: flex;
     flex-direction: column-reverse;
