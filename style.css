@@ -1,0 +1,15 @@
+body.kt-extensions-custom_theme--dark div.kt-side-panel-slide kt-board>thead>tr>th {
+    padding: 10px;
+}
+
+kt-board>tbody>tr {
+    height: unset;
+}
+kt-board > tbody > tr > td kt-tasklist,
+kt-board > thead > tr > td kt-tasklist {
+  min-height: unset;
+}
+
+.kt-js-affix-v {
+    margin-top: unset;
+}
